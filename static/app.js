@@ -1,3 +1,4 @@
+// Modul frontend untuk dashboard AURUM.
 (() => {
   const $ = (selector) => document.querySelector(selector);
   const $$ = (selector) => [...document.querySelectorAll(selector)];
