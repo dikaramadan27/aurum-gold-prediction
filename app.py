@@ -1,5 +1,5 @@
 """AURUM: Flask API untuk data Gold Futures (GC=F) dan model LSTM.
-
+# Menambahkan dokumentasi model LSTM
 Catatan: nilai prediksi bersifat eksperimental/edukatif, bukan saran investasi.
 """
 from __future__ import annotations
