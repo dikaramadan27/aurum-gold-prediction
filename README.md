@@ -79,3 +79,11 @@ Kemudian buka `http://127.0.0.1:5000`.
 ## Catatan
 
 Data dan hasil prediksi digunakan untuk keperluan edukasi/penelitian, bukan sebagai saran investasi. Data harga diambil dari Yahoo Finance sehingga memerlukan koneksi internet.
+
+## Hasil Pengujian
+
+- Halaman Beranda: berhasil ditampilkan
+- Data Harga Emas: berhasil mengambil data dari Yahoo Finance
+- Prediksi LSTM: berhasil dijalankan
+- Evaluasi Model: berhasil menampilkan MAE, RMSE, MAPE, dan R²
+- Download CSV: berhasil digunakan
